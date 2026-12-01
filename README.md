@@ -42,7 +42,7 @@ vinicius@dev:~$ uptime
 
 ## Sobre mim
 
-Desenvolvedor **Full Stack** com 5 anos construindo sistemas que vão do hardware à interface: back-end em **C#/.NET**, front-end web em **React/TypeScript** e integração com equipamentos físicos de múltiplos fabricantes.
+Desenvolvedor **Pleno** com 5 anos construindo sistemas que vão do hardware à interface: back-end em **C#/.NET**, front-end web em **React/TypeScript** e integração com equipamentos físicos de múltiplos fabricantes.
 
 Hoje atuo em squad alocado no **BTG Pactual** via **FCamara**, na evolução e sustentação de aplicações corporativas — funcionalidades em arquitetura de **Micro Frontends**, integração entre sistemas de squads distintos e entregas em desenvolvimento, QA, homologação (UAT) e produção via **Azure DevOps**.
 
