@@ -54,11 +54,9 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 
 ## Tech Stack
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
+<div align="center">
 
-**Back-end**
+<b>Back-end</b>
 
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/.NET%207%2F8%2F10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
@@ -67,7 +65,7 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 <img src="https://img.shields.io/badge/Dapper-512BD4?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 
-**Front-end**
+<b>Front-end</b>
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0a0e17" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -76,10 +74,7 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
-    </td>
-    <td valign="top" width="50%">
-
-**Dados & mensageria**
+<b>Dados & mensageria</b>
 
 <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -89,7 +84,7 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
 <img src="https://img.shields.io/badge/MassTransit-0a0e17?style=for-the-badge" />
 
-**Infra & entrega**
+<b>Infra & entrega</b>
 
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" />
@@ -99,9 +94,7 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
 <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
 
-    </td>
-  </tr>
-</table>
+</div>
 
 ## Ferramentas
 
@@ -159,7 +152,7 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 ## Objetivos atuais
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/assets/terminal.svg" alt="Objetivos atuais — terminal" width="100%" />
+  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/assets/goals.svg" alt="Objetivos atuais — terminal" width="100%" />
 </div>
 
 <details>
