@@ -149,6 +149,13 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 
 ## Objetivos atuais
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/assets/terminal.svg" alt="Objetivos atuais — terminal" width="100%" />
+</div>
+
+<details>
+<summary>Ver em texto</summary>
+
 ```console
 vinicius@dev:~$ current --focus
 > Full Stack no BTG Pactual via FCamara — C#/.NET, React/TypeScript
@@ -164,6 +171,8 @@ vinicius@dev:~$ roadmap --next
 vinicius@dev:~$ contact --open
 > full stack · sistemas distribuídos · integração de hardware
 ```
+
+</details>
 
 ---
 
