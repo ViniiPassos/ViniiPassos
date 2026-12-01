@@ -170,8 +170,7 @@ vinicius@dev:~$ contact --open
 ## Estatísticas
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ViniiPassos&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniiPassos&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/metrics.base.svg" alt="GitHub Stats" width="100%" />
 </div>
 
 <div align="center">
@@ -179,11 +178,12 @@ vinicius@dev:~$ contact --open
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ViniiPassos&bg_color=0D1117&color=22D3EE&line=818CF8&point=FFFFFF&area=true&hide_border=true&custom_title=Atividade%20de%20commits" alt="Activity Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/metrics.languages.svg" alt="Top Languages" width="49%" />
+  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/metrics.habits.svg" alt="Habits" width="49%" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ViniiPassos&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
+  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/metrics.achievements.svg" alt="Achievements" width="100%" />
 </div>
 
 <div align="center">
