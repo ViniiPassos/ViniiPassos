@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" fill="none" role="img" aria-label="Objetivos atuais de Vinicius Passos">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" fill="none" role="img" aria-label="Objetivos atuais de Vinicius Passos">
   <defs>
     <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -14,17 +14,22 @@
       <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.05"/>
       <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="c1"><rect x="0" y="76" width="0" height="26"><animate attributeName="width" values="0;560" dur="0.35s" begin="0.3s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c2"><rect x="0" y="104" width="0" height="26"><animate attributeName="width" values="0;560" dur="0.35s" begin="0.75s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c3"><rect x="0" y="132" width="0" height="26"><animate attributeName="width" values="0;560" dur="0.4s" begin="1.2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c4"><rect x="0" y="160" width="0" height="26"><animate attributeName="width" values="0;700" dur="0.45s" begin="1.7s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c5"><rect x="0" y="188" width="0" height="26"><animate attributeName="width" values="0;700" dur="0.45s" begin="2.25s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c6"><rect x="0" y="216" width="0" height="26"><animate attributeName="width" values="0;700" dur="0.45s" begin="2.8s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c7"><rect x="0" y="244" width="0" height="26"><animate attributeName="width" values="0;700" dur="0.4s" begin="3.35s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c8"><rect x="0" y="272" width="0" height="26"><animate attributeName="width" values="0;700" dur="0.4s" begin="3.85s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c01"><rect x="0" y="72" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.30s" begin="0.30s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c02"><rect x="0" y="98" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.34s" begin="0.68s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c03"><rect x="0" y="124" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.30s" begin="1.10s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c04"><rect x="0" y="150" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.42s" begin="1.48s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c05"><rect x="0" y="176" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.42s" begin="1.98s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c06"><rect x="0" y="202" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.42s" begin="2.48s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c07"><rect x="0" y="228" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.30s" begin="2.98s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c08"><rect x="0" y="254" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.44s" begin="3.36s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c09"><rect x="0" y="280" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.44s" begin="3.88s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c10"><rect x="0" y="306" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.36s" begin="4.40s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c11"><rect x="0" y="332" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.46s" begin="4.84s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c12"><rect x="0" y="358" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.32s" begin="5.38s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c13"><rect x="0" y="384" width="0" height="30"><animate attributeName="width" values="0;760" dur="0.40s" begin="5.78s" fill="freeze"/></rect></clipPath>
   </defs>
 
-  <rect width="900" height="330" rx="14" fill="url(#tbg)" stroke="#1e293b"/>
+  <rect width="900" height="450" rx="14" fill="url(#tbg)" stroke="#1e293b"/>
   <rect x="1" y="1" width="898" height="42" rx="13" fill="#0f172a"/>
   <rect x="1" y="30" width="898" height="13" fill="#0f172a"/>
   <rect x="1" y="43" width="898" height="1" fill="url(#bar)" opacity="0.5"/>
@@ -33,25 +38,30 @@
   <circle cx="46" cy="22" r="6" fill="#facc15"/>
   <circle cx="66" cy="22" r="6" fill="#34d399"/>
   <text x="88" y="27" font-family="'Fira Code',Consolas,monospace" font-size="12" fill="#64748b">vinicius@dev — bash</text>
-  <text x="878" y="27" text-anchor="end" font-family="'Fira Code',Consolas,monospace" font-size="11" fill="#475569">session 01</text>
+  <text x="878" y="27" text-anchor="end" font-family="'Fira Code',Consolas,monospace" font-size="11" fill="#475569">session 02</text>
 
   <g font-family="'Fira Code',Consolas,monospace" font-size="15">
-    <text x="24" y="94" fill="#22d3ee" clip-path="url(#c1)">$ whoami</text>
-    <text x="24" y="122" fill="#e2e8f0" clip-path="url(#c2)">vinicius_passos — full stack .net developer</text>
-    <text x="24" y="150" fill="#22d3ee" clip-path="url(#c3)">$ current --focus</text>
-    <text x="24" y="178" fill="#34d399" clip-path="url(#c4)">&gt; Full Stack no BTG Pactual via FCamara — C#/.NET, React/TypeScript</text>
-    <text x="24" y="206" fill="#34d399" clip-path="url(#c5)">&gt; micro frontends, integração entre sistemas e Azure DevOps</text>
-    <text x="24" y="234" fill="#34d399" clip-path="url(#c6)">&gt; confiabilidade e observabilidade de serviços em produção</text>
-    <text x="24" y="262" fill="#e2e8f0" clip-path="url(#c7)">[em andamento] padronizar componentes entre micro frontends</text>
-    <text x="24" y="290" fill="#94a3b8" clip-path="url(#c8)">[planejado]    open source em .NET e artigos técnicos</text>
+    <text x="24" y="92" fill="#22d3ee" clip-path="url(#c01)">$ whoami</text>
+    <text x="24" y="118" fill="#e2e8f0" clip-path="url(#c02)">vinicius_passos — full stack .net developer</text>
+    <text x="24" y="144" fill="#22d3ee" clip-path="url(#c03)">$ current --focus</text>
+    <text x="24" y="170" fill="#34d399" clip-path="url(#c04)">&gt; Full Stack no BTG Pactual via FCamara — C#/.NET, React/TypeScript</text>
+    <text x="24" y="196" fill="#34d399" clip-path="url(#c05)">&gt; micro frontends, integração entre sistemas e releases em Azure DevOps</text>
+    <text x="24" y="222" fill="#34d399" clip-path="url(#c06)">&gt; confiabilidade e observabilidade de serviços em produção</text>
+    <text x="24" y="248" fill="#22d3ee" clip-path="url(#c07)">$ roadmap --next</text>
+    <text x="24" y="274" fill="#e2e8f0" clip-path="url(#c08)">[em andamento] padronizar componentes e contratos entre micro frontends</text>
+    <text x="24" y="300" fill="#e2e8f0" clip-path="url(#c09)">[em andamento] reduzir tempo de entrega com pipelines CI/CD mais previsíveis</text>
+    <text x="24" y="326" fill="#94a3b8" clip-path="url(#c10)">[planejado]    open source em .NET</text>
+    <text x="24" y="352" fill="#94a3b8" clip-path="url(#c11)">[planejado]    escrever sobre integração de hardware, mensageria e tempo real</text>
+    <text x="24" y="378" fill="#22d3ee" clip-path="url(#c12)">$ contact --open</text>
+    <text x="24" y="404" fill="#34d399" clip-path="url(#c13)">&gt; full stack · sistemas distribuídos · integração de hardware</text>
   </g>
 
-  <text x="24" y="318" font-family="'Fira Code',Consolas,monospace" font-size="15" fill="#22d3ee">$</text>
-  <rect x="40" y="305" width="9" height="16" fill="#22d3ee">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" begin="4.4s" repeatCount="indefinite"/>
+  <text x="24" y="436" font-family="'Fira Code',Consolas,monospace" font-size="15" fill="#22d3ee">$</text>
+  <rect x="40" y="422" width="9" height="16" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" begin="6.2s" repeatCount="indefinite"/>
   </rect>
 
   <rect x="0" y="-60" width="900" height="60" fill="url(#scan)">
-    <animate attributeName="y" values="-60;330" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="-60;450" dur="6s" repeatCount="indefinite"/>
   </rect>
 </svg>

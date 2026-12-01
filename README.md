@@ -18,6 +18,13 @@
   <img src="https://img.shields.io/badge/Status-online-34d399?style=flat-square" alt="Status" />
 </div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ViniiPassos/ViniiPassos/main/assets/status.svg" alt="whoami / status / uptime" width="100%" />
+</div>
+
+<details>
+<summary>Ver em texto</summary>
+
 ```console
 vinicius@dev:~$ whoami
 vinicius_passos — full stack .net developer
@@ -28,6 +35,8 @@ online  ·  BTG Pactual (via FCamara)  ·  híbrido, São Paulo
 vinicius@dev:~$ uptime
 5 anos em produção  ·  15+ microsserviços  ·  10+ fabricantes integrados
 ```
+
+</details>
 
 ---
 
