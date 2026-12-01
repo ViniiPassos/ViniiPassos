@@ -151,18 +151,18 @@ Gosto de código legível, revisão de código e documentação que outra pessoa
 
 ```console
 vinicius@dev:~$ current --focus
-> evoluir como Full Stack em ambiente corporativo (BTG Pactual via FCamara)
-> aprofundar arquitetura de micro frontends e integração entre sistemas
-> confiabilidade, observabilidade e CI/CD de ponta a ponta
+> Full Stack no BTG Pactual via FCamara — C#/.NET, React/TypeScript
+> micro frontends, integração entre sistemas e releases em Azure DevOps
+> confiabilidade e observabilidade de serviços em produção
 
 vinicius@dev:~$ roadmap --next
-[em andamento] micro frontends e padronização de componentes
-[em andamento] observabilidade e confiabilidade de serviços em produção
-[planejado]    contribuir com open source em .NET
-[planejado]    escrever sobre integração de hardware e mensageria
+[em andamento] padronizar componentes e contratos entre micro frontends
+[em andamento] reduzir tempo de entrega com pipelines CI/CD mais previsíveis
+[planejado]    open source em .NET
+[planejado]    escrever sobre integração de hardware, mensageria e tempo real
 
 vinicius@dev:~$ contact --open
-> aberto a conversas sobre full stack, sistemas distribuídos e integração de hardware
+> full stack · sistemas distribuídos · integração de hardware
 ```
 
 ---
